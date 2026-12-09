@@ -20,3 +20,5 @@
   - For an edge case that is not covered in the filtering above, see: https://hackmd.io/@aligho/B1_cX7bq-e
     -   A pdf of this is in **./pdfs_of_notes/**
   - To see how space group 166 may be written as a subgroup of space group 227, see: https://hackmd.io/@aligho/ryO1VHDiWx
+
+**./fig3_revision/**: Data and code for the revised **Figure 3(b)** and **3(c)** (referee response, points 3 and 4): $E_z$ on the $x=0$, $y=0$ and $z=0$ planes for $25^3$ and $35^3$ cells, and the directionally averaged field decay with power-law fits. See **./fig3_revision/README.md**.
