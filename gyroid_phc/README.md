@@ -1,4 +1,4 @@
-We recreate gyroid PhC reported here: https://www.nature.com/articles/nphoton.2013.42
+## All code in this directory concerns variations on the geometry reported in the (double) gyroid **PhC** reported here: https://www.nature.com/articles/nphoton.2013.42
 
 ### Description of notebooks and subdirectories: 
 
